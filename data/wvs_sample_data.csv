@@ -1,0 +1,52 @@
+country,age,gender,education,happiness,life_satisfaction,trust_in_people,political_interest,income_level
+USA,25,Male,University,Very happy,8,3,Somewhat interested,High
+USA,45,Female,High school,Quite happy,7,2,Not very interested,Medium
+USA,62,Male,Primary,Not very happy,5,1,Not at all interested,Low
+UK,30,Female,University,Very happy,9,4,Very interested,High
+UK,28,Male,University,Quite happy,7,3,Somewhat interested,Medium
+UK,55,Female,High school,Quite happy,6,2,Not very interested,Medium
+Germany,35,Male,University,Very happy,8,4,Very interested,High
+Germany,42,Female,High school,Quite happy,7,3,Somewhat interested,High
+Germany,68,Male,Primary,Not very happy,4,2,Not very interested,Low
+France,29,Female,University,Quite happy,7,3,Somewhat interested,Medium
+France,50,Male,High school,Not very happy,5,2,Not at all interested,Medium
+France,38,Female,University,Very happy,9,4,Very interested,High
+Japan,33,Male,University,Quite happy,6,2,Not very interested,Medium
+Japan,47,Female,High school,Quite happy,7,3,Somewhat interested,Medium
+Japan,56,Male,University,Not very happy,5,2,Not at all interested,High
+China,26,Female,University,Very happy,8,3,Somewhat interested,Medium
+China,41,Male,High school,Quite happy,7,2,Not very interested,Low
+China,39,Female,University,Quite happy,8,3,Very interested,High
+India,24,Male,University,Very happy,9,4,Very interested,Medium
+India,52,Female,Primary,Quite happy,6,2,Not very interested,Low
+India,35,Male,High school,Quite happy,7,3,Somewhat interested,Medium
+Brazil,28,Female,University,Very happy,8,4,Somewhat interested,Medium
+Brazil,44,Male,High school,Quite happy,6,2,Not very interested,Low
+Brazil,31,Female,University,Very happy,9,4,Very interested,High
+Mexico,27,Male,High school,Quite happy,7,3,Somewhat interested,Medium
+Mexico,49,Female,Primary,Not very happy,5,1,Not at all interested,Low
+Mexico,36,Male,University,Very happy,8,3,Very interested,High
+Australia,32,Female,University,Very happy,9,4,Very interested,High
+Australia,58,Male,High school,Quite happy,7,2,Not very interested,Medium
+Australia,40,Female,University,Very happy,8,4,Somewhat interested,High
+Canada,29,Male,University,Quite happy,7,3,Somewhat interested,High
+Canada,45,Female,High school,Quite happy,6,2,Not very interested,Medium
+Canada,37,Male,University,Very happy,9,4,Very interested,High
+Spain,31,Female,University,Quite happy,7,3,Somewhat interested,Medium
+Spain,53,Male,High school,Not very happy,5,2,Not at all interested,Low
+Spain,34,Female,University,Very happy,8,4,Very interested,High
+Italy,28,Male,University,Quite happy,7,3,Somewhat interested,Medium
+Italy,46,Female,Primary,Not very happy,4,1,Not at all interested,Low
+Italy,38,Male,University,Very happy,8,4,Very interested,High
+Russia,33,Female,High school,Quite happy,6,2,Not very interested,Medium
+Russia,51,Male,University,Not very happy,5,2,Not at all interested,Medium
+Russia,29,Female,University,Quite happy,7,3,Somewhat interested,High
+SouthKorea,26,Male,University,Quite happy,7,3,Somewhat interested,High
+SouthKorea,43,Female,High school,Quite happy,6,2,Not very interested,Medium
+SouthKorea,35,Male,University,Very happy,8,4,Very interested,High
+Sweden,30,Female,University,Very happy,9,4,Very interested,High
+Sweden,48,Male,University,Very happy,8,4,Somewhat interested,High
+Sweden,36,Female,University,Very happy,9,4,Very interested,High
+Netherlands,32,Male,University,Very happy,8,4,Very interested,High
+Netherlands,54,Female,High school,Quite happy,7,3,Somewhat interested,Medium
+Netherlands,39,Male,University,Very happy,9,4,Very interested,High
